@@ -53,6 +53,6 @@ jobs:
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
       - name: Run markdownlint
-        uses: igorshubovych/markdownlint-cli@cbcdc463be5464e25e3e955a511599a67b9b987f # v0.50.0
+        uses: igorshubovych/markdownlint-cli@bf6d1792b8bc7f6cc93f10cc27735a4cb0c38e47 # v0.50.1
         with:
           config: .markdownlint.yaml
